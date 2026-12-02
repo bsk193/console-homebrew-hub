@@ -1,16 +1,56 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.0.9.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.0.9.elf",
+    "filename": "ps5upload-13.0.20.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.0.20.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.9/ps5upload-13.0.9.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.20/ps5upload-13.0.20.elf",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-02",
+    "release_date": "2026-12-02",
+    "version": "v13.0.20",
+    "checksum": "17f5f2f439c4590dc16b28c51341f553c98e281dfb4afedbc4fea383b9279b1f"
+  },
+  {
+    "name": "Payload Manager",
+    "filename": "pldmgr_v0.6.5.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/pldmgr_v0.6.5.elf",
+    "source": "https://github.com/itsPLK/ps5-payload-manager/releases",
+    "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
     "category": "Utilities",
     "description": "",
     "last_update": "2026-11-30",
     "release_date": "2026-11-30",
-    "version": "v13.0.9",
-    "checksum": "e8c9ad42e763639a7b53b1c3ae3f55f5bbe041a03ecd0e2c9d0c935be01c434c"
+    "version": "v0.6.5",
+    "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+  },
+  {
+    "name": "WebKit Autoloader X",
+    "filename": "webkit-autoloader-x-installer_v1.3.2_ps5_x-v1.3.2.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/webkit-autoloader-x-installer_v1.3.2_ps5_x-v1.3.2.elf",
+    "source": "https://github.com/bsk193/ps5-webkit-autoloader-x/releases",
+    "source_direct": "https://github.com/bsk193/ps5-webkit-autoloader-x/releases/download/x-v1.3.2/webkit-autoloader-x-installer_v1.3.2_ps5.elf",
+    "asset_pattern": "webkit-autoloader-x-installer.*\\.elf",
+    "category": "Utilities",
+    "description": "PS5 WebKit exploit autoloader X installer ELF by bsk193.",
+    "last_update": "2026-11-30",
+    "release_date": "2026-11-30",
+    "version": "x-v1.3.2",
+    "checksum": "3e9ab15be0d0e6eb971eda6845260445d188ce34d1cc3ab44cda4f7bfbba9951"
+  },
+  {
+    "name": "Payload Manager X",
+    "filename": "pldmgrx_v1.1.6_x-v1.1.6.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/pldmgrx_v1.1.6_x-v1.1.6.elf",
+    "source": "https://github.com/bsk193/ps5-payload-manager-x/releases",
+    "source_direct": "https://github.com/bsk193/ps5-payload-manager-x/releases/download/x-v1.1.6/pldmgrx_v1.1.6.elf",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-11-30",
+    "release_date": "2026-11-30",
+    "version": "x-v1.1.6",
+    "checksum": "479bc6f3d462d3f476096e0b08df766b3385238f56009c37e328120779d5f99c"
   },
   {
     "name": "PS5Debug",
@@ -24,19 +64,6 @@
     "release_date": "2026-11-29",
     "version": "1.3.3",
     "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c"
-  },
-  {
-    "name": "Payload Manager",
-    "filename": "pldmgr_v0.6.4.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/pldmgr_v0.6.4.elf",
-    "source": "https://github.com/itsPLK/ps5-payload-manager/releases",
-    "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-11-28",
-    "release_date": "2026-11-28",
-    "version": "v0.6.4",
-    "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
   },
   {
     "name": "Garlic Save Manager",
@@ -94,20 +121,6 @@
     "checksum": "c3bfb1db0f1fda7fe640e95711d78ae2cf9e94efa12742b5fc19c660ec43d627"
   },
   {
-    "name": "WebKit Autoloader X",
-    "filename": "webkit-autoloader-x-installer_v1.3.1_ps5_x-v1.3.1.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/webkit-autoloader-x-installer_v1.3.1_ps5_x-v1.3.1.elf",
-    "source": "https://github.com/bsk193/ps5-webkit-autoloader-x/releases",
-    "source_direct": "https://github.com/bsk193/ps5-webkit-autoloader-x/releases/download/x-v1.3.1/webkit-autoloader-x-installer_v1.3.1_ps5.elf",
-    "asset_pattern": "webkit-autoloader-x-installer.*\\.elf",
-    "category": "Utilities",
-    "description": "PS5 WebKit exploit autoloader X installer ELF by bsk193.",
-    "last_update": "2026-11-20",
-    "release_date": "2026-11-20",
-    "version": "x-v1.3.1",
-    "checksum": "1ee40bdde72914f02fbb0edf05571cf82647285bb8783a2dc32f3b1dc527357c"
-  },
-  {
     "name": "elfldr",
     "filename": "elfldr-ps5_v0.28.elf",
     "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/elfldr-ps5_v0.28.elf",
@@ -146,19 +159,6 @@
     "release_date": "2026-11-08",
     "version": "1.7beta12",
     "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
-  },
-  {
-    "name": "Payload Manager X",
-    "filename": "pldmgrx_v1.1.5_x-v1.1.5.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/pldmgrx_v1.1.5_x-v1.1.5.elf",
-    "source": "https://github.com/bsk193/ps5-payload-manager-x/releases",
-    "source_direct": "https://github.com/bsk193/ps5-payload-manager-x/releases/download/x-v1.1.5/pldmgrx_v1.1.5.elf",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-11-05",
-    "release_date": "2026-11-05",
-    "version": "x-v1.1.5",
-    "checksum": "b3466551464b9cb3535a05d86cd1a4dee854204f8e5a675363d9316fee7d7da3"
   },
   {
     "name": "onionHEN",
