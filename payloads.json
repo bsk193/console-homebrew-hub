@@ -1,16 +1,60 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.4.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.4.elf",
+    "filename": "ps5upload-13.1.24.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.24.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.4/ps5upload-13.1.4.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.24/ps5upload-13.1.24.elf",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-05",
-    "release_date": "2026-12-05",
-    "version": "v13.1.4",
-    "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227"
+    "last_update": "2026-12-10",
+    "release_date": "2026-12-10",
+    "version": "v13.1.24",
+    "checksum": "e9a936986d17b3aa0a6d016883b262c08f223550889d1d926ae31a4f19a34471"
+  },
+  {
+    "name": "onionHEN",
+    "filename": "OnionHEN_v1.0.0-beta4.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/OnionHEN_v1.0.0-beta4.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+    "asset_pattern": "OnionHEN\\.elf",
+    "category": "Utilities",
+    "min_fw": "4.03",
+    "max_fw": "12.70",
+    "description": "PS5 homebrew enabler based on etaHEN. Supports firmware 4.03\u201312.7.",
+    "last_update": "2026-12-09",
+    "release_date": "2026-12-09",
+    "version": "v1.0.0-beta4",
+    "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0"
+  },
+  {
+    "name": "ps-patch-system",
+    "filename": "patch-bundle-loader-prospero_48007192576.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/patch-bundle-loader-prospero_48007192576.elf",
+    "source": "https://github.com/illusionyy/ps-patch-system/releases",
+    "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/48007192576/patch-bundle-loader-prospero.elf",
+    "asset_pattern": "^patch-bundle-loader-prospero\\.elf$",
+    "category": "Utilities",
+    "description": "App patching system for PS4/PS5 \u2014 web dashboard for managing game patches. PS5 loader ELF.",
+    "last_update": "2026-12-08",
+    "release_date": "2026-12-08",
+    "version": "48007192576",
+    "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489"
+  },
+  {
+    "name": "WebKit Autoloader",
+    "filename": "webkit-autoloader-installer_v0.9.0.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/webkit-autoloader-installer_v0.9.0.elf",
+    "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+    "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+    "asset_pattern": "webkit-autoloader-installer.*\\.elf",
+    "category": "Utilities",
+    "description": "PS5 WebKit exploit autoloader installer ELF by itsPLK.",
+    "last_update": "2026-12-07",
+    "release_date": "2026-12-07",
+    "version": "v0.9.0",
+    "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe"
   },
   {
     "name": "Payload Manager",
@@ -37,22 +81,6 @@
     "release_date": "2026-12-04",
     "version": "v2.0.4",
     "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2"
-  },
-  {
-    "name": "onionHEN",
-    "filename": "OnionHEN_v1.0.0-beta2.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/OnionHEN_v1.0.0-beta2.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
-    "asset_pattern": "OnionHEN\\.elf",
-    "category": "Utilities",
-    "min_fw": "4.03",
-    "max_fw": "12.70",
-    "description": "PS5 homebrew enabler based on etaHEN. Supports firmware 4.03\u201312.7.",
-    "last_update": "2026-12-03",
-    "release_date": "2026-12-03",
-    "version": "v1.0.0-beta2",
-    "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922"
   },
   {
     "name": "WebKit Autoloader X",
@@ -109,20 +137,6 @@
     "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
   },
   {
-    "name": "WebKit Autoloader",
-    "filename": "webkit-autoloader-installer_v0.8.4.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/webkit-autoloader-installer_v0.8.4.elf",
-    "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-    "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-    "asset_pattern": "webkit-autoloader-installer.*\\.elf",
-    "category": "Utilities",
-    "description": "PS5 WebKit exploit autoloader installer ELF by itsPLK.",
-    "last_update": "2026-11-23",
-    "release_date": "2026-11-23",
-    "version": "v0.8.4",
-    "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6"
-  },
-  {
     "name": "Kura Loader",
     "filename": "kura-loader_v1.6.60.elf",
     "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/kura-loader_v1.6.60.elf",
@@ -175,20 +189,6 @@
     "release_date": "2026-11-08",
     "version": "1.7beta12",
     "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
-  },
-  {
-    "name": "ps-patch-system",
-    "filename": "patch-bundle-loader-prospero_38108724867.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/patch-bundle-loader-prospero_38108724867.elf",
-    "source": "https://github.com/illusionyy/ps-patch-system/releases",
-    "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
-    "asset_pattern": "^patch-bundle-loader-prospero\\.elf$",
-    "category": "Utilities",
-    "description": "App patching system for PS4/PS5 \u2014 web dashboard for managing game patches. PS5 loader ELF.",
-    "last_update": "2026-10-11",
-    "release_date": "2026-10-11",
-    "version": "38108724867",
-    "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589"
   },
   {
     "name": "PegasusDL",
