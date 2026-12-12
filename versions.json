@@ -1,16 +1,16 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.28.elf",
-    "version": "v13.1.28",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.28.elf",
-    "checksum": "78b0f39a17cc46a8b6b077a7c315cb53d0f8734239c1e910e51391c467794b75",
+    "filename": "ps5upload-13.1.32.elf",
+    "version": "v13.1.32",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.32.elf",
+    "checksum": "efcd80b3fc799fafa6bea7a96969e843a08c37db096bad4feb2352f4e5f46956",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-12"
   },
   {
     "name": "PS5Upload",
@@ -105,29 +105,29 @@
   },
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.27.elf",
-    "version": "v13.1.27",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.27.elf",
-    "checksum": "080b6aa80d0a91f62d89cf92fe3a076f39a5d739e3021de680c967a012307138",
+    "filename": "ps5upload-13.1.31.elf",
+    "version": "v13.1.31",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.31.elf",
+    "checksum": "e6f69abd9a870e3eb87b2e1dd0925215c28c9b30658f6ce8cea4b1cad54c9388",
+    "channel": "stable",
+    "min_fw": "",
+    "max_fw": "",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-12"
+  },
+  {
+    "name": "PS5Upload",
+    "filename": "ps5upload-13.1.30.elf",
+    "version": "v13.1.30",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.30.elf",
+    "checksum": "5d2c72b9836bdceb65e86429e10a50d2b416b1f2d1fb65ae54cc04dd2451dc41",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
     "last_update": "2026-12-11"
-  },
-  {
-    "name": "PS5Upload",
-    "filename": "ps5upload-13.1.26.elf",
-    "version": "v13.1.26",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.26.elf",
-    "checksum": "fdfd94e3ce1815476352b66e14280298053fa8e81c89e00716d1a81b6eec4191",
-    "channel": "stable",
-    "min_fw": "",
-    "max_fw": "",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-12-10"
   },
   {
     "name": "onionHEN",
