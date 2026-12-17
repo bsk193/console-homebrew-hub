@@ -1,16 +1,16 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.38.elf",
-    "version": "v13.1.38",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.38.elf",
-    "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
+    "filename": "ps5upload-13.1.39.elf",
+    "version": "v13.1.39",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.39.elf",
+    "checksum": "6579c7f0d39c33751804cc71378ae682ab18b04349ce471f19efd8e524a17b94",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-14"
+    "last_update": "2026-12-17"
   },
   {
     "name": "PS5Upload",
@@ -79,16 +79,16 @@
   },
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-12.6.9.elf",
-    "version": "v12.6.9",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-12.6.9.elf",
-    "checksum": "10899fec6943124b70d229e983ab98be9eb1ac9d24573b6c8abcd7636f8757bb",
-    "channel": "experimental",
+    "filename": "ps5upload-13.1.38.elf",
+    "version": "v13.1.38",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.38.elf",
+    "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
+    "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-11-18"
+    "last_update": "2026-12-14"
   },
   {
     "name": "PS5Upload",
@@ -104,17 +104,43 @@
     "last_update": "2026-12-14"
   },
   {
-    "name": "PS5Upload",
-    "filename": "ps5upload-13.1.36.elf",
-    "version": "v13.1.36",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.36.elf",
-    "checksum": "622718cc2590118669c4d5cf73b2e352eab6b80ad20211f53519f78bfd2ecee3",
+    "name": "ftpsrv",
+    "filename": "ftpsrv-ps5_v0.23.elf",
+    "version": "v0.23",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_v0.23.elf",
+    "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-13"
+    "last_update": "2026-12-16"
+  },
+  {
+    "name": "ftpsrv",
+    "filename": "ftpsrv-ps5_v0.22.elf",
+    "version": "v0.22",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_v0.22.elf",
+    "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
+    "channel": "stable",
+    "min_fw": "",
+    "max_fw": "",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-11-08"
+  },
+  {
+    "name": "ftpsrv",
+    "filename": "ftpsrv-ps5_v0.21.1.elf",
+    "version": "v0.21.1",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_v0.21.1.elf",
+    "checksum": "7d4b31c83eae4e056580482a3a074e1db25922efc74ac1e439473b45d71a5938",
+    "channel": "stable",
+    "min_fw": "",
+    "max_fw": "",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-08-20"
   },
   {
     "name": "onionHEN",
@@ -1378,45 +1404,6 @@
     "last_update": "2026-08-29"
   },
   {
-    "name": "ftpsrv",
-    "filename": "ftpsrv-ps5_v0.22.elf",
-    "version": "v0.22",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_v0.22.elf",
-    "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
-    "channel": "stable",
-    "min_fw": "",
-    "max_fw": "",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-11-08"
-  },
-  {
-    "name": "ftpsrv",
-    "filename": "ftpsrv-ps5_v0.21.1.elf",
-    "version": "v0.21.1",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_v0.21.1.elf",
-    "checksum": "7d4b31c83eae4e056580482a3a074e1db25922efc74ac1e439473b45d71a5938",
-    "channel": "stable",
-    "min_fw": "",
-    "max_fw": "",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-08-20"
-  },
-  {
-    "name": "ftpsrv",
-    "filename": "ftpsrv-ps5_v0.21.elf",
-    "version": "v0.21",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_v0.21.elf",
-    "checksum": "c580f0534ac6349dc5a4a5c656eaced537b4c2b18da51886d943cea6393436c8",
-    "channel": "stable",
-    "min_fw": "",
-    "max_fw": "",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-08-02"
-  },
-  {
     "name": "ShadowMountPlus",
     "filename": "shadowmountplus_1.7beta12.elf",
     "version": "1.7beta12",
@@ -2042,16 +2029,16 @@
   },
   {
     "name": "BFpilot",
-    "filename": "bfpilot_v0.4.9.elf",
-    "version": "v0.4.9",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/bfpilot_v0.4.9.elf",
-    "checksum": "b9226a4321de09d434579d651b9fdbb5ce0ccbe5c65f86bb2e951c324da4df9f",
+    "filename": "bfpilot_v0.5.0-beta.1.elf",
+    "version": "v0.5.0-beta.1",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/bfpilot_v0.5.0-beta.1.elf",
+    "checksum": "929d10fc67bd6d4aaa56723e83a2af6f48a1936e51e96ca5f3fa04a298d85f67",
     "channel": "experimental",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-10-24"
+    "last_update": "2026-12-16"
   },
   {
     "name": "BFpilot",
@@ -2601,16 +2588,16 @@
   },
   {
     "name": "BFpilot Installer",
-    "filename": "bfpilot-installer_bfpilot_v0.4.9.elf",
-    "version": "v0.4.9",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/bfpilot-installer_bfpilot_v0.4.9.elf",
-    "checksum": "b9226a4321de09d434579d651b9fdbb5ce0ccbe5c65f86bb2e951c324da4df9f",
+    "filename": "bfpilot-installer_bfpilot_v0.5.0-beta.1.elf",
+    "version": "v0.5.0-beta.1",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/bfpilot-installer_bfpilot_v0.5.0-beta.1.elf",
+    "checksum": "929d10fc67bd6d4aaa56723e83a2af6f48a1936e51e96ca5f3fa04a298d85f67",
     "channel": "experimental",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-10-24"
+    "last_update": "2026-12-16"
   },
   {
     "name": "BFpilot Installer",
