@@ -1,16 +1,16 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.47.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.47.elf",
+    "filename": "ps5upload-13.1.51.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.51.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.47/ps5upload-13.1.47.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-20",
-    "release_date": "2026-12-20",
-    "version": "v13.1.47",
-    "checksum": "4fbe7a1003aa3ab14192e77e98a607c8eb273365be7b12283be9dc4d59c85b31"
+    "last_update": "2026-12-21",
+    "release_date": "2026-12-21",
+    "version": "v13.1.51",
+    "checksum": "b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6"
   },
   {
     "name": "Garlic Save Manager",
