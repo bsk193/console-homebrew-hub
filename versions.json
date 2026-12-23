@@ -1,16 +1,16 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.53.elf",
-    "version": "v13.1.53",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.53.elf",
-    "checksum": "3a8f2df82aaac969b897247846355c56414fd952f1295b057d70edff28409972",
+    "filename": "ps5upload-13.1.56.elf",
+    "version": "v13.1.56",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.56.elf",
+    "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-22"
+    "last_update": "2026-12-23"
   },
   {
     "name": "PS5Upload",
@@ -27,29 +27,29 @@
   },
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.52.elf",
-    "version": "v13.1.52",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.52.elf",
-    "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
+    "filename": "ps5upload-13.1.55.elf",
+    "version": "v13.1.55",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.55.elf",
+    "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-21"
+    "last_update": "2026-12-22"
   },
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-13.1.51.elf",
-    "version": "v13.1.51",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.51.elf",
-    "checksum": "b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6",
+    "filename": "ps5upload-13.1.53.elf",
+    "version": "v13.1.53",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.53.elf",
+    "checksum": "3a8f2df82aaac969b897247846355c56414fd952f1295b057d70edff28409972",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-21"
+    "last_update": "2026-12-22"
   },
   {
     "name": "BFpilot",
@@ -1639,6 +1639,19 @@
   },
   {
     "name": "ShadowMountPlus",
+    "filename": "ShadowMountPlus_1.7beta13.elf",
+    "version": "1.7beta13",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ShadowMountPlus_1.7beta13.elf",
+    "checksum": "726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb",
+    "channel": "experimental",
+    "min_fw": "",
+    "max_fw": "",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-22"
+  },
+  {
+    "name": "ShadowMountPlus",
     "filename": "shadowmountplus_1.7beta8.elf",
     "version": "1.7beta8",
     "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/shadowmountplus_1.7beta8.elf",
@@ -2003,6 +2016,19 @@
   },
   {
     "name": "ftpsrv DR",
+    "filename": "ftpsrv-ps5_1.16.1-ng.elf",
+    "version": "1.16.1-ng",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_1.16.1-ng.elf",
+    "checksum": "b5ce92eeb1f58964fcaae0e032e22c59040c6e12841effacd69d74590793df88",
+    "channel": "experimental",
+    "min_fw": "",
+    "max_fw": "",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-22"
+  },
+  {
+    "name": "ftpsrv DR",
     "filename": "ftpsrv-ps5_1.6-ng-test2.elf",
     "version": "1.6-ng-test2",
     "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_1.6-ng-test2.elf",
@@ -2240,7 +2266,7 @@
     "filename": "nanodns_0.4.elf",
     "version": "0.4",
     "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/nanodns_0.4.elf",
-    "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+    "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
