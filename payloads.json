@@ -1,16 +1,69 @@
 [
   {
-    "name": "PS5Upload",
-    "filename": "ps5upload-13.1.57.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-13.1.57.elf",
-    "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
+    "name": "Garlic Save Manager",
+    "filename": "garlic-savemgr_v2.0.8-sdk-src.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.8-sdk-src.elf",
+    "source": "https://github.com/earthonion/garlic-savemgr/releases",
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-23",
-    "release_date": "2026-12-23",
-    "version": "v13.1.57",
-    "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784"
+    "last_update": "2026-12-25",
+    "release_date": "2026-12-25",
+    "version": "v2.0.8-sdk-src",
+    "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2"
+  },
+  {
+    "name": "NPFakeSignIn",
+    "filename": "np-fake-signin-ps5_v1.5.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/np-fake-signin-ps5_v1.5.elf",
+    "source": "https://github.com/earthonion/np-fake-signin/releases",
+    "source_direct": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-25",
+    "release_date": "2026-12-25",
+    "version": "v1.5",
+    "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b"
+  },
+  {
+    "name": "PS5Upload",
+    "filename": "ps5upload-14.0.2.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.2.elf",
+    "source": "https://github.com/phantomptr/ps5upload/releases",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-24",
+    "release_date": "2026-12-24",
+    "version": "v14.0.2",
+    "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2"
+  },
+  {
+    "name": "zftpd",
+    "filename": "zftpd-ps5-v1.7.2.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/zftpd-ps5-v1.7.2.elf",
+    "source": "https://github.com/seregonwar/zftpd/releases",
+    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf",
+    "asset_pattern": "^zftpd-ps5-v.+\\.elf$",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-24",
+    "release_date": "2026-12-24",
+    "version": "1.7.2",
+    "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b"
+  },
+  {
+    "name": "nanoDNS",
+    "filename": "nanodns_0.4a.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/nanodns_0.4a.elf",
+    "source": "https://github.com/drakmor/nanoDNS/releases",
+    "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-24",
+    "release_date": "2026-12-24",
+    "version": "0.4a",
+    "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
   },
   {
     "name": "ShadowMountPlus",
@@ -24,6 +77,19 @@
     "release_date": "2026-12-23",
     "version": "1.17beta13b",
     "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e"
+  },
+  {
+    "name": "ftpsrv DR",
+    "filename": "ftpsrv-ps5_1.16.1-ng.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_1.16.1-ng.elf",
+    "source": "https://github.com/drakmor/ftpsrv/releases",
+    "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-22",
+    "release_date": "2026-12-22",
+    "version": "1.16.1-ng",
+    "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4"
   },
   {
     "name": "BFpilot",
@@ -54,19 +120,6 @@
     "release_date": "2026-12-21",
     "version": "v1.0.0-beta10",
     "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b"
-  },
-  {
-    "name": "Garlic Save Manager",
-    "filename": "garlic-savemgr_v2.0.8.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.8.elf",
-    "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-12-19",
-    "release_date": "2026-12-19",
-    "version": "v2.0.8",
-    "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded"
   },
   {
     "name": "ftpsrv",
@@ -164,20 +217,6 @@
     "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c"
   },
   {
-    "name": "zftpd",
-    "filename": "zftpd-ps5-v1.7.1.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/zftpd-ps5-v1.7.1.elf",
-    "source": "https://github.com/seregonwar/zftpd/releases",
-    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-v1.7.1.elf",
-    "asset_pattern": "^zftpd-ps5-v.+\\.elf$",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-11-27",
-    "release_date": "2026-11-27",
-    "version": "v1.7.1",
-    "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
-  },
-  {
     "name": "Kura Loader",
     "filename": "kura-loader_v1.6.60.elf",
     "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/kura-loader_v1.6.60.elf",
@@ -256,19 +295,6 @@
     "release_date": "2026-09-20",
     "version": "v1.11",
     "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779"
-  },
-  {
-    "name": "ftpsrv DR",
-    "filename": "ftpsrv-ps5_1.16-ng-stable.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ftpsrv-ps5_1.16-ng-stable.elf",
-    "source": "https://github.com/drakmor/ftpsrv/releases",
-    "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-09-20",
-    "release_date": "2026-09-20",
-    "version": "1.16-ng-stable",
-    "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32"
   },
   {
     "name": "A53 PPR",
@@ -352,19 +378,6 @@
     "release_date": "2026-08-21",
     "version": "v1.0.4",
     "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b"
-  },
-  {
-    "name": "nanoDNS",
-    "filename": "nanodns_0.4.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/nanodns_0.4.elf",
-    "source": "https://github.com/drakmor/nanoDNS/releases",
-    "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-08-04",
-    "release_date": "2026-08-04",
-    "version": "0.4",
-    "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1"
   },
   {
     "name": "Fan Target 85",
@@ -562,19 +575,6 @@
     "release_date": "2026-04-30",
     "version": "0.1",
     "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52"
-  },
-  {
-    "name": "NPFakeSignIn",
-    "filename": "np-fake-signin-ps5_1.1.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/np-fake-signin-ps5_1.1.elf",
-    "source": "https://github.com/earthonion/np-fake-signin/releases",
-    "source_direct": "https://github.com/earthonion/np-fake-signin/releases/download/1.1/np-fake-signin-ps5.elf",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-02-02",
-    "release_date": "2026-02-02",
-    "version": "1.1",
-    "checksum": "6a38ee251b2252ae6752bf23f4f22d970d449731cfe69c1f513f18670efd5314"
   },
   {
     "name": "KStuff",
