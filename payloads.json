@@ -1,30 +1,44 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-14.0.6.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.6.elf",
+    "filename": "ps5upload-14.0.10.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.10.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
     "category": "Utilities",
     "description": "",
     "last_update": "2026-12-26",
     "release_date": "2026-12-26",
-    "version": "v14.0.6",
-    "checksum": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683"
+    "version": "v14.0.10",
+    "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b"
   },
   {
     "name": "zftpd",
-    "filename": "zftpd-ps5-v1.8.0.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/zftpd-ps5-v1.8.0.elf",
+    "filename": "zftpd-ps5-v1.8.1.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/zftpd-ps5-v1.8.1.elf",
     "source": "https://github.com/seregonwar/zftpd/releases",
-    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf",
+    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-v1.8.1.elf",
     "asset_pattern": "^zftpd-ps5-v.+\\.elf$",
     "category": "Utilities",
     "description": "",
     "last_update": "2026-12-26",
     "release_date": "2026-12-26",
-    "version": "v1.8.0",
-    "checksum": "797c5a62140e56abb2fd2ed8062a101d58cc3d4da4785eb8617093762eefdeac"
+    "version": "v1.8.1",
+    "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418"
+  },
+  {
+    "name": "BFpilot",
+    "filename": "bfpilot_v0.5.2.elf",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/bfpilot_v0.5.2.elf",
+    "source": "https://github.com/ItsBlurf/BFpilot/releases",
+    "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf",
+    "asset_pattern": "^bfpilot\\.elf$",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2026-12-26",
+    "release_date": "2026-12-26",
+    "version": "v0.5.2",
+    "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf"
   },
   {
     "name": "Garlic Save Manager",
@@ -103,20 +117,6 @@
     "release_date": "2026-12-22",
     "version": "1.16.1-ng",
     "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4"
-  },
-  {
-    "name": "BFpilot",
-    "filename": "bfpilot_v0.5.1.elf",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/bfpilot_v0.5.1.elf",
-    "source": "https://github.com/ItsBlurf/BFpilot/releases",
-    "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
-    "asset_pattern": "^bfpilot\\.elf$",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2026-12-21",
-    "release_date": "2026-12-21",
-    "version": "v0.5.1",
-    "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56"
   },
   {
     "name": "onionHEN",
