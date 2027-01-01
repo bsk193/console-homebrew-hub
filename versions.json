@@ -1,16 +1,16 @@
 [
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-14.0.21.elf",
-    "version": "v14.0.21",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.21.elf",
-    "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
+    "filename": "ps5upload-14.0.23.elf",
+    "version": "v14.0.23",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.23.elf",
+    "checksum": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-31"
+    "last_update": "2027-01-01"
   },
   {
     "name": "PS5Upload",
@@ -27,42 +27,42 @@
   },
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-14.0.20.elf",
-    "version": "v14.0.20",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.20.elf",
-    "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
+    "filename": "ps5upload-14.0.22.elf",
+    "version": "v14.0.22",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.22.elf",
+    "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-30"
+    "last_update": "2026-12-31"
   },
   {
     "name": "PS5Upload",
-    "filename": "ps5upload-14.0.19.elf",
-    "version": "v14.0.19",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.19.elf",
-    "checksum": "154a8affe006526d4b8ecfbfee31b4ab8e5030c3c8257ba7a1cf07b70de99fd7",
+    "filename": "ps5upload-14.0.21.elf",
+    "version": "v14.0.21",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/ps5upload-14.0.21.elf",
+    "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-30"
+    "last_update": "2026-12-31"
   },
   {
     "name": "Garlic Save Manager",
-    "filename": "garlic-savemgr_v2.0.16.elf",
-    "version": "v2.0.16",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.16.elf",
-    "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
+    "filename": "garlic-savemgr_v2.0.20.elf",
+    "version": "v2.0.20",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.20.elf",
+    "checksum": "6d1679fd066813ef9d5defb1621b9fe57b311445efa66eafcd9fd8c695357a34",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-30"
+    "last_update": "2027-01-01"
   },
   {
     "name": "Garlic Save Manager",
@@ -105,29 +105,29 @@
   },
   {
     "name": "Garlic Save Manager",
-    "filename": "garlic-savemgr_v2.0.15.elf",
-    "version": "v2.0.15",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.15.elf",
-    "checksum": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01",
+    "filename": "garlic-savemgr_v2.0.19.elf",
+    "version": "v2.0.19",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.19.elf",
+    "checksum": "dd6d5a9c75001e3dee21295b26be4ebe753fc8a77fafcffb8ed308a552e617df",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-30"
+    "last_update": "2027-01-01"
   },
   {
     "name": "Garlic Save Manager",
-    "filename": "garlic-savemgr_v2.0.14.elf",
-    "version": "v2.0.14",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.14.elf",
-    "checksum": "704eab54fa43b786d1530d4484d54d85347ed163e78ef2660e3ecdc4e341ac1a",
+    "filename": "garlic-savemgr_v2.0.18.elf",
+    "version": "v2.0.18",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/garlic-savemgr_v2.0.18.elf",
+    "checksum": "21d0f1791ed60c68f2922065c4f3b23294fffbb90c3ab0b7f5313dcb6be889e0",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2026-12-30"
+    "last_update": "2027-01-01"
   },
   {
     "name": "zftpd",
@@ -3147,16 +3147,16 @@
   },
   {
     "name": "etaHEN",
-    "filename": "etaHEN-2.5B.bin",
-    "version": "2.5B",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/etaHEN-2.5B.bin",
-    "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
+    "filename": "etaHEN-3.0B.elf",
+    "version": "3.0B",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/etaHEN-3.0B.elf",
+    "checksum": "30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d",
     "channel": "stable",
     "min_fw": "",
     "max_fw": "",
     "category": "Utilities",
     "description": "",
-    "last_update": "2025-12-25"
+    "last_update": "2026-12-31"
   },
   {
     "name": "etaHEN",
@@ -3199,6 +3199,19 @@
   },
   {
     "name": "etaHEN",
+    "filename": "etaHEN-2.5B.bin",
+    "version": "2.5B",
+    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/etaHEN-2.5B.bin",
+    "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
+    "channel": "stable",
+    "min_fw": "",
+    "max_fw": "",
+    "category": "Utilities",
+    "description": "",
+    "last_update": "2025-12-25"
+  },
+  {
+    "name": "etaHEN",
     "filename": "etaHEN-2.4B.bin",
     "version": "2.4B",
     "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/etaHEN-2.4B.bin",
@@ -3209,18 +3222,5 @@
     "category": "Utilities",
     "description": "",
     "last_update": "2025-12-02"
-  },
-  {
-    "name": "etaHEN",
-    "filename": "etaHEN-2.3B.bin",
-    "version": "2.3B",
-    "url": "https://github.com/bsk193/console-homebrew-hub/releases/download/v1.0.0/etaHEN-2.3B.bin",
-    "checksum": "15159a1e4063068920b7efcee8d4ff814845014d2c574f27528841f608c75404",
-    "channel": "stable",
-    "min_fw": "",
-    "max_fw": "",
-    "category": "Utilities",
-    "description": "",
-    "last_update": "2025-09-05"
   }
 ]
